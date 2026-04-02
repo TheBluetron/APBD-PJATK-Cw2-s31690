@@ -1,0 +1,24 @@
+﻿# Pliki tymczasowe systemu
+*.tmp
+*.log
+
+# Foldery build i bin
+bin/
+obj/
+
+# Pliki konfiguracyjne IDE
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Pliki NuGet
+*.nupkg
+packages/
+
+# Pliki tymczasowe Ridera
+*.DotSettings.user
+
+# Inne pliki tymczasowe
+*.vs/
